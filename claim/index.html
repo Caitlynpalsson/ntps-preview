@@ -156,6 +156,35 @@ html.is-expired .eh-tag,html.is-expired .eh-pop{display:none!important}
 .eh-dot{color:var(--muted);font-size:14px}
 
 :root{--serif:"Playfair Display";--sans:"Montserrat";--bg:#F5F8F9;--paper:#FFFFFF;--ink:#1F1F1F;--muted:#5B6568;--brand:#1F7F8E;--brand-d:#16616D;--accent:#2AA3B5;--line:#DCE6E8;--strip-bg:#1F2A2D;--strip-ink:#EEF5F6;--strip-muted:#C2D2D5;--accent-on-dark:#7FD6E2;--glow:#DDF2F5;--header-bg:rgba(245,248,249,.93);--pr:14px;--r:14px}
+
+.claim-hero{padding:64px 0 36px;text-align:center}
+.claim-hero h1{font-size:clamp(40px,7vw,64px);margin:12px auto 18px}
+.claim-hero p{color:var(--muted);max-width:36em;margin:0 auto 10px;font-size:18px}
+.claim-wrap{width:min(760px,100% - 40px);margin-inline:auto}
+.incl{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;margin:18px 0}
+.incl h2{font-size:30px;margin-bottom:16px}
+.incl ul{list-style:none;display:grid;gap:11px}
+.incl li{padding-left:28px;position:relative}
+.incl li::before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:6px;border-left:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);transform:rotate(-45deg)}
+.price{background:var(--strip-bg);color:var(--strip-ink);border-radius:var(--r);padding:34px 28px;text-align:center;margin:18px 0}
+.price small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-on-dark)}
+.price b{display:block;font-size:64px;line-height:1.05;color:#fff;margin:6px 0 4px}
+.price p{color:var(--strip-muted)}
+.price .deposit{color:#fff;font-size:17px;margin-top:6px}
+.price .btn{width:100%;max-width:380px}
+.price .btn.eh-book{margin-top:22px;background:#fff;color:var(--strip-bg);border-color:#fff}
+.price .btn.eh-book:hover{background:var(--accent-on-dark);border-color:var(--accent-on-dark)}
+.price .btn.secondary-deposit{margin-top:12px;background:transparent;color:#fff;border-color:rgba(255,255,255,.55);min-height:44px;font-size:14px;padding:0 22px}
+.price .btn.secondary-deposit:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.price .soon{display:none;margin-top:8px;font-size:14px;color:var(--accent-on-dark)}
+.price.pending .soon{display:block}
+.care{border:1px dashed var(--accent);border-radius:var(--r);padding:22px 26px;margin:18px 0;color:var(--muted)}
+.care b{color:var(--ink);font-weight:600}
+.after{text-align:center;color:var(--muted);margin:26px 0 10px}
+.q{text-align:center;margin:10px 0}
+.q:last-child{margin-bottom:70px}
+.q a{color:var(--brand);text-underline-offset:3px}
+
 </style>
 </head>
 <body>
