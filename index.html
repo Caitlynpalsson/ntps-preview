@@ -3,135 +3,203 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#F5F8F9">
+<meta name="theme-color" content="#0E1114">
 <meta name="robots" content="noindex, nofollow">
-<title>North Texas Plastic Surgery · Plastic Surgery &amp; Med Spa · Dallas, Plano, Southlake, Frisco, McKinney &amp; Fort Worth</title>
-<meta name="description" content="North Texas Plastic Surgery and its med spa team of aesthetic providers serving Dallas, Plano, Southlake, Frisco, McKinney and Fort Worth.">
-<meta property="og:title" content="North Texas Plastic Surgery · Plastic Surgery &amp; Med Spa · Dallas, Plano, Southlake, Frisco, McKinney &amp; Fort Worth">
-<meta property="og:description" content="North Texas Plastic Surgery and its med spa team of aesthetic providers serving Dallas, Plano, Southlake, Frisco, McKinney and Fort Worth.">
+<title>North Texas Plastic Surgery · Board-Certified Plastic Surgery · Dallas, Plano, Southlake, Frisco, McKinney &amp; Fort Worth</title>
+<meta name="description" content="North Texas Plastic Surgery: an elite surgical team led by board-certified, Harvard-trained plastic surgeon Dr. Sacha Obaid, serving Dallas, Plano, Southlake, Frisco, McKinney and Fort Worth.">
+<meta property="og:title" content="North Texas Plastic Surgery · Board-Certified Plastic Surgery · Dallas, Plano, Southlake, Frisco, McKinney &amp; Fort Worth">
+<meta property="og:description" content="North Texas Plastic Surgery: an elite surgical team led by board-certified, Harvard-trained plastic surgeon Dr. Sacha Obaid, serving Dallas, Plano, Southlake, Frisco, McKinney and Fort Worth.">
 <style>
+
 @font-face{font-family:"Playfair Display";font-weight:500;font-style:normal;font-display:swap;src:url(fonts/playfair-500.woff2) format("woff2")}
 @font-face{font-family:"Playfair Display";font-weight:500;font-style:italic;font-display:swap;src:url(fonts/playfair-500i.woff2) format("woff2")}
 @font-face{font-family:"Montserrat";font-weight:400 600;font-style:normal;font-display:swap;src:url(fonts/montserrat-400.woff2) format("woff2")}
 
-:root{--r:18px;--btn-r:999px}
+:root{
+ --serif:"Playfair Display";--sans:"Montserrat";
+ --obsidian:#0E1114;--charcoal:#14181D;--charcoal-2:#1B2128;
+ --stone:#F8F7F4;--white:#FFFFFF;
+ --ink:#14181D;--muted:#5A6169;--line:#E1DED7;--line-dark:rgba(255,255,255,.12);
+ --steel:#6F8794;--steel-l:#A9BCC6;--silver:#C9C2B4;
+ --on-dark:#F4F2EE;--on-dark-muted:#AEB6BC;
+ --r:2px;
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:var(--sans),system-ui,sans-serif;font-size:16px;line-height:1.65;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
-h1,h2,h3,.stat b,.big-phone,.price b{font-family:var(--serif),Georgia,serif;font-weight:var(--serif-w,500);line-height:1.08;letter-spacing:var(--serif-ls,-.01em);font-variant-numeric:lining-nums}
+body{font-family:var(--sans),system-ui,sans-serif;font-size:16px;line-height:1.7;color:var(--ink);background:var(--stone);-webkit-font-smoothing:antialiased;padding-bottom:124px}
+h1,h2,h3,.stat b,.big-phone{font-family:var(--serif),Georgia,serif;font-weight:500;line-height:1.06;letter-spacing:-.005em;font-variant-numeric:lining-nums}
 a{color:inherit}
 img{max-width:100%}
-.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
-.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:var(--btn-r);background:var(--brand);color:var(--on-brand,#fff);text-decoration:none;font-weight:500;font-size:15px;border:1px solid var(--brand);transition:background .2s,transform .2s;text-align:center;line-height:1.25}
-.btn:hover{background:var(--brand-d);border-color:var(--brand-d);transform:translateY(-1px)}
-.btn.ghost{background:transparent;color:var(--brand)}
-.btn.ghost:hover{background:var(--brand);color:var(--on-brand,#fff)}
-header{position:sticky;top:0;z-index:20;background:var(--header-bg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
-.brand{font-family:var(--serif),serif;font-size:19px;line-height:1.1;text-decoration:none;color:var(--ink)}
-.brand small{display:block;font-family:var(--sans),sans-serif;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:3px}
-nav.links{display:none;gap:28px;font-size:14px}
-nav.links a{text-decoration:none;color:var(--muted)}
-nav.links a:hover{color:var(--brand)}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.eyebrow{display:inline-block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--steel);font-weight:600}
+.eyebrow::before{content:"";display:inline-block;width:28px;height:1px;background:currentColor;vertical-align:middle;margin-right:12px;opacity:.8}
+
+/* Buttons: tailored rectangles */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 30px;border-radius:var(--r);background:var(--obsidian);color:#fff;text-decoration:none;font-weight:500;font-size:13px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--obsidian);transition:background .2s,color .2s,border-color .2s;text-align:center;line-height:1.3}
+.btn:hover{background:var(--charcoal-2);border-color:var(--charcoal-2)}
+.btn.ghost{background:transparent;color:var(--obsidian)}
+.btn.ghost:hover{background:var(--obsidian);color:#fff}
+.btn.light{background:var(--white);color:var(--obsidian);border-color:var(--white)}
+.btn.light:hover{background:var(--silver);border-color:var(--silver)}
+.btn.outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn.outline-light:hover{background:#fff;color:var(--obsidian);border-color:#fff}
+
+/* Header */
+header{position:sticky;top:0;z-index:20;background:rgba(14,17,20,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line-dark);color:var(--on-dark)}
+.topbar{display:none}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.brand .mark{width:34px;height:34px;border:1px solid var(--steel-l);display:grid;place-items:center;font-family:var(--serif),serif;font-size:15px;letter-spacing:.02em;color:var(--steel-l)}
+.brand .txt{font-family:var(--serif),serif;font-size:19px;line-height:1;letter-spacing:.01em}
+.brand small{display:block;font-family:var(--sans),sans-serif;font-size:8.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--steel-l);margin-top:5px}
+nav.links{display:none;gap:30px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+nav.links a{text-decoration:none;color:var(--on-dark-muted)}
+nav.links a:hover{color:#fff}
 .nav .short{display:inline}.nav .long{display:none}
-.nav .btn{min-height:42px;padding:0 20px;font-size:14px}
-.hero{padding:44px 0 64px;position:relative;overflow:hidden;background:var(--hero-bg,transparent)}
-.hero::before{content:"";position:absolute;right:-180px;top:-160px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,var(--glow) 0,transparent 68%)}
-.hero-grid{display:grid;gap:36px;position:relative}
-.hero h1{font-size:clamp(40px,8.6vw,76px);margin:14px 0 18px}
-.hero h1 em{color:var(--brand);font-style:italic}
-.hero p.lead{font-size:18px;color:var(--muted);max-width:34em}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.creds{margin-top:22px;font-size:13px;color:var(--muted);letter-spacing:.06em}
-.portrait{position:relative;justify-self:center;width:min(300px,76vw)}
-.portrait::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:var(--pr);border:1px solid var(--accent);opacity:.6}
-.portrait img{position:relative;display:block;width:100%;height:auto;border-radius:var(--pr);aspect-ratio:4/5;object-fit:cover;object-position:var(--pp,50% 20%);box-shadow:0 24px 50px -24px rgba(0,0,0,.45)}
-.portrait figcaption{position:relative;margin-top:30px;font-size:13px;color:var(--muted);text-align:center}
-.hero.dark{--muted:var(--dark-muted);color:#fff}
-.hero.dark h1 em{color:var(--accent)}
-.hero.dark .btn{background:var(--accent);border-color:var(--accent);color:var(--on-accent,#111)}
-.hero.dark .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
-.hero.dark .btn.ghost:hover{background:#fff;color:#111}
-.hero.dark .eyebrow{color:var(--accent)}
-.strip{background:var(--strip-bg);color:var(--strip-ink)}
+.nav .btn{min-height:42px;padding:0 18px;font-size:12px;white-space:nowrap;background:transparent;border-color:var(--steel-l);color:#fff}
+.nav .btn:hover{background:#fff;color:var(--obsidian);border-color:#fff}
+
+/* Hero */
+.hero{position:relative;background:var(--obsidian);color:var(--on-dark);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 85% 10%,rgba(111,135,148,.16),transparent 55%);pointer-events:none}
+.hero-grid{display:grid;gap:40px;position:relative;padding:44px 0 48px}
+.hero h1{font-size:clamp(40px,10.5vw,80px);margin:18px 0 20px;color:#fff}
+.hero h1 em{display:block;font-style:italic;color:var(--steel-l)}
+.hero .eyebrow{color:var(--steel-l)}
+.hero p.lead{font-size:16px;color:var(--on-dark-muted);max-width:34em;line-height:1.75}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.creds{margin-top:26px;padding-top:20px;border-top:1px solid var(--line-dark);font-size:11.5px;color:var(--on-dark-muted);letter-spacing:.16em;text-transform:uppercase}
+.portrait{position:relative;justify-self:center;width:min(380px,82vw);margin:0}
+.portrait .frame{position:relative;padding:0}
+.portrait .frame::before{content:"";position:absolute;inset:-12px 12px 12px -12px;border:1px solid rgba(169,188,198,.55);pointer-events:none}
+.portrait img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;filter:saturate(.92) contrast(1.03)}
+.portrait figcaption{position:relative;margin-top:18px;padding-top:12px;border-top:1px solid var(--line-dark);display:flex;justify-content:space-between;gap:12px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--on-dark-muted)}
+.portrait figcaption b{font-weight:500;color:#fff}
+
+/* Surgeons row */
+.docs{padding:44px 0 48px;background:var(--stone);border-bottom:1px solid var(--line)}
+.docs-head{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:30px}
+.docs-head h2{font-size:clamp(30px,4.4vw,44px);margin-top:10px}
+.docs-row{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:24px 8px;justify-items:center}
+.docs-row li{width:100%}
+.doc{display:flex;flex-direction:column;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.doc-ring{display:block;width:76px;height:76px;padding:4px;border-radius:50%;background:var(--white);border:1px solid #CFCAC0;box-shadow:0 10px 24px -16px rgba(14,17,20,.5);transition:transform .2s ease,border-color .2s ease}
+.doc-ring img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;background:#dfe3e6}
+.doc b{font-weight:500;font-size:11.5px;line-height:1.3;text-align:center;letter-spacing:.1em;text-transform:uppercase}
+.doc:hover .doc-ring,.doc:focus-visible .doc-ring{transform:translateY(-3px);border-color:var(--obsidian)}
+.doc:focus-visible{outline:2px solid var(--steel);outline-offset:4px}
+
+/* Trust strip */
+.strip{background:var(--charcoal);color:var(--on-dark);border-bottom:1px solid var(--line-dark)}
 .strip-grid{display:grid;gap:0}
-.stat{padding:26px 4px;border-bottom:1px solid rgba(255,255,255,.14)}
+.stat{padding:26px 0;border-bottom:1px solid var(--line-dark)}
 .stat:last-child{border-bottom:0}
-.stat b{display:block;font-size:44px;line-height:1;color:#fff}
-.stat span{display:block;margin-top:8px;font-size:14px;color:var(--strip-muted);max-width:26em}
-section{padding:72px 0}
-.sec-head{max-width:40em;margin-bottom:36px}
-.sec-head h2{font-size:clamp(34px,6vw,52px);margin:10px 0 14px}
+.stat b{display:block;font-size:40px;line-height:1;color:#fff}
+.stat b em{font-style:normal;color:var(--steel-l)}
+.stat span{display:block;margin-top:10px;font-size:13.5px;color:var(--on-dark-muted);max-width:28em}
+
+/* Sections */
+section{padding:76px 0}
+.sec-head{max-width:42em;margin-bottom:40px}
+.sec-head h2{font-size:clamp(34px,5.6vw,54px);margin:12px 0 16px}
 .sec-head p{color:var(--muted)}
-.two{display:grid;gap:22px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px}
-.card h3{font-size:28px;margin-bottom:10px}
-.card p{color:var(--muted);font-size:15px}
-.card blockquote{margin-top:14px;padding-left:16px;border-left:2px solid var(--accent);font-size:15px;color:var(--ink);font-style:italic}
-.card ul{list-style:none;margin-top:14px;display:grid;gap:8px;font-size:15px;color:var(--ink)}
-.card li{padding-left:22px;position:relative}
-.card li::before{content:"";position:absolute;left:0;top:.75em;width:10px;height:1px;background:var(--accent)}
-.services{background:var(--paper);border-block:1px solid var(--line)}
-.svc-list{display:grid;gap:0;grid-template-columns:1fr}
-.svc-list li{list-style:none;padding:15px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline;font-size:16px}
-.svc-list li i{font-style:normal;font-family:var(--serif),serif;color:var(--accent);font-size:18px;min-width:26px}
-.photo-band{padding:0}
-.photo-band figure{position:relative}
-.photo-band img{display:block;width:100%;height:clamp(240px,42vw,520px);object-fit:cover;object-position:var(--band-pos,50% 40%)}
-.photo-band figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 0 22px;background:linear-gradient(transparent,rgba(0,0,0,.62));color:#fff;font-size:15px}
-.photo-band figcaption b{display:block;font-family:var(--serif),serif;font-weight:var(--serif-w,500);font-size:clamp(24px,4vw,36px);line-height:1.15}
-.feature{display:grid;gap:30px;align-items:center}
-.feature img{width:100%;max-width:360px;justify-self:center;border-radius:var(--r);box-shadow:0 24px 50px -24px rgba(0,0,0,.45)}
-.about-grid{display:grid;gap:36px}
+.proc{background:var(--white);border-bottom:1px solid var(--line)}
+.proc-grid{display:grid;gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.pcard{display:block;text-decoration:none;padding:30px 0 32px;border-bottom:1px solid var(--line);position:relative;transition:background .2s}
+.pcard:last-child{border-bottom:0}
+.pcard .num{font-family:var(--serif),serif;font-size:15px;color:var(--steel);letter-spacing:.1em}
+.pcard h3{font-size:30px;margin:8px 0 10px}
+.pcard p{color:var(--muted);font-size:15px;max-width:34em}
+.pcard ul{list-style:none;margin-top:14px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;color:var(--ink)}
+.pcard ul li::before{content:"·";margin-right:8px;color:var(--steel)}
+.pcard .more{display:inline-block;margin-top:18px;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;border-bottom:1px solid var(--ink);padding-bottom:3px}
+.pcard:hover .more{border-color:var(--steel);color:var(--steel)}
+
+/* Surgery center */
+.center{background:var(--obsidian);color:var(--on-dark)}
+.center .eyebrow{color:var(--steel-l)}
+.center-grid{display:grid;gap:40px}
+.center h2{font-size:clamp(34px,5.6vw,54px);margin:12px 0 18px;color:#fff}
+.center p{color:var(--on-dark-muted);margin-bottom:14px;max-width:36em}
+.facts{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line-dark)}
+.facts div{padding:22px 18px 22px 0;border-bottom:1px solid var(--line-dark)}
+.facts b{display:block;font-family:var(--serif),serif;font-weight:500;font-size:26px;color:#fff;line-height:1.1}
+.facts span{display:block;margin-top:6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--on-dark-muted)}
+
+/* About */
+.about-grid{display:grid;gap:40px}
+.about h2{font-size:clamp(34px,5.6vw,54px);margin:12px 0 18px}
 .about p{color:var(--muted);margin-bottom:16px}
-.about p.big{font-family:var(--serif),serif;font-size:clamp(25px,4.2vw,33px);line-height:1.25;color:var(--ink)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.chips span{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 14px;font-size:13px;color:var(--brand)}
-.timeline{display:grid;gap:0}
-.timeline div{padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
-.timeline b{display:block;font-weight:600;color:var(--ink)}
-.timeline span{color:var(--muted)}
-.mini{display:flex;gap:16px;align-items:center;margin-top:22px;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
-.mini img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 20%}
-.mini p{margin:0;font-size:14px}
-.visit{background:var(--strip-bg);color:var(--strip-ink)}
-.visit .eyebrow{color:var(--accent-on-dark)}
-.visit h2{color:#fff}
-.visit-grid{display:grid;gap:30px}
-.visit p,.visit li{color:var(--strip-muted)}
-.big-phone{display:block;font-size:clamp(40px,9vw,64px);color:#fff;text-decoration:none;line-height:1.1;margin:6px 0 18px}
-.info{display:grid;gap:18px}
-.info div{border-top:1px solid rgba(255,255,255,.16);padding-top:14px;color:var(--strip-muted)}
-.info small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-on-dark);margin-bottom:4px}
-.info a{color:#fff;text-underline-offset:3px;overflow-wrap:anywhere}
-.visit .btn{background:#fff;color:var(--strip-bg);border-color:#fff}
-.visit .btn:hover{background:var(--accent-on-dark);border-color:var(--accent-on-dark)}
-.claim-cta{background:var(--bg);border-top:1px solid var(--line);text-align:center;padding:72px 0}
-.claim-cta h2{font-size:clamp(32px,5.5vw,48px);margin:10px 0 12px}
+.about p.big{font-family:var(--serif),serif;font-size:clamp(24px,3.6vw,32px);line-height:1.28;color:var(--ink)}
+.roster{list-style:none;border-top:1px solid var(--ink)}
+.roster li a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.roster li a b{font-weight:500;font-size:15px}
+.roster li a span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:right}
+.roster li a:hover b{color:var(--steel)}
+
+/* Med spa (secondary) */
+.medspa{background:var(--stone);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:64px 0}
+.medspa-grid{display:grid;gap:32px}
+.medspa h2{font-size:clamp(28px,4vw,38px);margin:10px 0 12px}
+.medspa p{color:var(--muted);font-size:15px;max-width:36em}
+.ms-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 28px;border-top:1px solid var(--line)}
+.ms-list li{padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}
+.ms-providers{margin-top:18px;font-size:13px;color:var(--muted)}
+.ms-link{display:inline-block;margin-top:16px;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;border-bottom:1px solid var(--ink);padding-bottom:3px;text-decoration:none}
+
+/* Locations + financing */
+.visit{background:var(--charcoal);color:var(--on-dark)}
+.visit .eyebrow{color:var(--steel-l)}
+.visit h2{color:#fff;font-size:clamp(34px,5.6vw,54px);margin:12px 0 14px}
+.visit p{color:var(--on-dark-muted)}
+.visit-grid{display:grid;gap:40px}
+.big-phone{display:block;font-size:clamp(40px,9vw,62px);color:#fff;text-decoration:none;line-height:1.1;margin:10px 0 22px}
+.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;border-top:1px solid var(--line-dark)}
+.loc{padding:16px 0;border-bottom:1px solid var(--line-dark);color:var(--on-dark-muted);font-size:14px;line-height:1.6}
+.loc small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--steel-l);margin-bottom:4px}
+.finance{margin-top:26px;padding-top:18px;border-top:1px solid var(--line-dark);font-size:14px;color:var(--on-dark-muted)}
+.finance b{color:#fff;font-weight:500}
+.finance a{color:#fff;text-underline-offset:3px}
+
+.claim-cta{background:var(--stone);text-align:center;padding:76px 0}
+.claim-cta h2{font-size:clamp(32px,5.5vw,48px);margin:12px 0 12px}
 .claim-cta p{color:var(--muted);max-width:34em;margin:0 auto 26px}
-footer{padding:30px 0 90px;font-size:13px;color:var(--muted)}
+footer{padding:28px 0 34px;font-size:12px;letter-spacing:.08em;color:var(--muted);background:var(--stone);border-top:1px solid var(--line)}
 footer .row{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
-.sticky-call{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;box-shadow:0 12px 30px -10px rgba(0,0,0,.55)}
+
+/* Mobile sticky bar + preview tag: fixed to the bottom, content padded clear of them */
+.sticky-call{position:fixed;left:0;right:0;bottom:0;z-index:30;min-height:60px;border-radius:0;border-left:0;border-right:0;border-bottom:0;background:var(--obsidian);border-color:var(--obsidian);box-shadow:0 -10px 30px -18px rgba(0,0,0,.6)}
+.eh-tag{position:fixed;left:12px;bottom:72px;z-index:40;font-family:var(--sans),sans-serif;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--on-dark);background:rgba(14,17,20,.92);border:1px solid rgba(169,188,198,.45);border-radius:2px;padding:5px 11px;pointer-events:none;box-shadow:0 6px 18px -8px rgba(0,0,0,.5)}
+.eh-tag a{color:var(--steel-l);text-underline-offset:2px;pointer-events:auto}
+
 @media(min-width:760px){
- .nav .short{display:none}.nav .long{display:inline}.brand{font-size:22px}.brand small{font-size:10px;letter-spacing:.16em}
- body{font-size:17px}
+ body{font-size:16.5px;padding-bottom:0}
+ .nav .short{display:none}.nav .long{display:inline}
+ .brand .txt{font-size:22px}.brand small{font-size:9.5px}
  nav.links{display:flex}
- .hero{padding:80px 0 96px}
- .hero-grid{grid-template-columns:1.25fr .75fr;align-items:center;gap:60px}
- .strip-grid{grid-template-columns:repeat(3,1fr);gap:40px}
- .stat{border-bottom:0;border-right:1px solid rgba(255,255,255,.14);padding:38px 28px 38px 0}
+ .hero-grid{grid-template-columns:1.2fr .8fr;align-items:center;gap:72px;padding:84px 0 92px}
+ .portrait{width:min(420px,100%)}
+ .strip-grid{grid-template-columns:repeat(4,1fr)}
+ .stat{border-bottom:0;border-right:1px solid var(--line-dark);padding:44px 28px}
+ .stat:first-child{padding-left:0}
  .stat:last-child{border-right:0}
- .two{grid-template-columns:1fr 1fr}
- .svc-list{grid-template-columns:1fr 1fr;column-gap:56px}
- .feature{grid-template-columns:.8fr 1.2fr;gap:60px}
- .about-grid{grid-template-columns:1.1fr .9fr;gap:70px}
- .visit-grid{grid-template-columns:1fr 1fr;gap:70px}
- section{padding:100px 0}
+ .proc-grid{grid-template-columns:1fr 1fr}
+ .pcard{padding:38px 40px 40px 0}
+ .pcard:nth-child(even){padding-left:40px;padding-right:0;border-left:1px solid var(--line)}
+ .pcard:nth-last-child(-n+2){border-bottom:0}
+ .center-grid{grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+ .about-grid{grid-template-columns:1.05fr .95fr;gap:80px}
+ .medspa-grid{grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+ .visit-grid{grid-template-columns:.9fr 1.1fr;gap:80px}
+ .loc-grid{grid-template-columns:repeat(3,1fr)}
+ section{padding:108px 0}
  .sticky-call{display:none}
- footer{padding-bottom:34px}
+ .eh-tag{left:16px;bottom:16px}
 }
+@media(min-width:480px){.doc-ring{width:92px;height:92px}.doc b{font-size:12.5px}}
+@media(min-width:900px){.docs{padding:60px 0 64px}.docs-row{grid-template-columns:repeat(8,1fr);gap:12px}.doc-ring{width:116px;height:116px;padding:5px}.doc b{font-size:13px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
 body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 img{-webkit-user-drag:none;user-drag:none}
 .expired{display:none;min-height:100vh;place-items:center;text-align:center;padding:40px 20px}
@@ -139,54 +207,30 @@ img{-webkit-user-drag:none;user-drag:none}
 .expired p{color:var(--muted)}
 html.is-expired body>*{display:none!important}
 html.is-expired body>.expired{display:grid!important}
-html.is-expired body{-webkit-user-select:auto;user-select:auto}
-.eh-tag{position:fixed;left:12px;bottom:12px;z-index:40;font-family:var(--sans),sans-serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:999px;padding:5px 11px;pointer-events:none;box-shadow:0 6px 18px -8px rgba(0,0,0,.35)}
-@media(max-width:759px){.eh-tag{left:10px;bottom:76px}}
-.eh-tag.claim-tag{bottom:12px}
+html.is-expired body{-webkit-user-select:auto;user-select:auto;padding-bottom:0}
 html.is-expired .eh-tag,html.is-expired .eh-pop{display:none!important}
-.eh-tag a{color:var(--brand);text-underline-offset:2px;pointer-events:auto}
-.eh-pop{position:fixed;inset:0;z-index:10000;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(15,15,20,.52);backdrop-filter:blur(3px)}
+.eh-pop{position:fixed;inset:0;z-index:10000;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(8,10,12,.66);backdrop-filter:blur(3px)}
 .eh-pop.open{display:flex}
-.eh-card{position:relative;width:min(440px,100%);background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:38px 28px 30px;text-align:center;box-shadow:0 30px 70px -20px rgba(0,0,0,.45);color:var(--ink)}
+.eh-card{position:relative;width:min(440px,100%);background:var(--stone);border:1px solid var(--line);border-radius:4px;padding:38px 28px 30px;text-align:center;box-shadow:0 30px 70px -20px rgba(0,0,0,.55);color:var(--ink)}
 .eh-card .eyebrow{display:block;margin-bottom:10px}
+.eh-card .eyebrow::before{display:none}
 .eh-card h2{font-size:clamp(30px,6vw,38px);margin-bottom:12px}
 .eh-card p{color:var(--muted);font-size:15px;margin-bottom:22px}
 .eh-card .btn{width:100%;margin-top:10px}
 .eh-x{position:absolute;top:10px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:transparent;color:var(--muted);font-size:26px;line-height:1;cursor:pointer}
 .eh-x:hover{background:var(--line);color:var(--ink)}
-.eh-card .eh-secondary,.eh-card .eh-meet{display:inline-block;margin-top:16px;font-size:14px;color:var(--brand);text-underline-offset:3px}
+.eh-card .eh-secondary,.eh-card .eh-meet{display:inline-block;margin-top:16px;font-size:14px;color:var(--ink);text-underline-offset:3px}
 .eh-dot{color:var(--muted);font-size:14px}
 
-:root{--serif:"Playfair Display";--sans:"Montserrat";--bg:#F5F8F9;--paper:#FFFFFF;--ink:#1F1F1F;--muted:#5B6568;--brand:#1F7F8E;--brand-d:#16616D;--accent:#2AA3B5;--line:#DCE6E8;--strip-bg:#1F2A2D;--strip-ink:#EEF5F6;--strip-muted:#C2D2D5;--accent-on-dark:#7FD6E2;--glow:#DDF2F5;--header-bg:rgba(245,248,249,.93);--pr:14px;--r:14px}
-.hero h1{font-size:clamp(36px,6.8vw,64px)}.nav .btn{white-space:nowrap}
-.team-grid{display:grid;gap:22px;grid-template-columns:repeat(2,1fr)}
-.member{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-align:center}
-.member img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%}
-.member b{display:block;padding:14px 8px 2px;font-weight:600}
-.member small{display:block;padding:0 8px 16px;color:var(--muted);font-size:13px}
-.member.np{display:flex;flex-direction:column;justify-content:center;min-height:180px;background:var(--glow)}
-.member.np b{font-family:var(--serif),serif;font-size:26px;font-weight:500}
-.awards{display:flex;flex-wrap:wrap;gap:26px;align-items:center;justify-content:center;margin-top:8px}
-.awards img{height:120px;width:auto}
-.portrait.land{width:min(520px,92vw)}
-.portrait.land img{aspect-ratio:3/2}
-.hero-logo{display:block;height:54px;width:auto;margin-bottom:18px}
-@media(min-width:760px){.team-grid{grid-template-columns:repeat(var(--tc,5),1fr)}.team-grid.three{grid-template-columns:repeat(3,1fr)}}
-
-/* Meet our surgeons: round headshot row */
-.docs{padding:40px 0 44px;background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.docs-head{text-align:center;margin-bottom:26px}
-.docs-head h2{font-size:clamp(28px,4.4vw,40px);margin-top:8px}
-.docs-row{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:22px 8px;justify-items:center}
-.docs-row li{width:100%}
-.doc{display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
-.doc-ring{display:block;width:76px;height:76px;padding:3px;border-radius:50%;background:linear-gradient(145deg,var(--accent),var(--brand-d));box-shadow:0 6px 18px rgba(31,127,142,.16);transition:transform .2s ease,box-shadow .2s ease}
-.doc-ring img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid var(--paper);background:var(--glow)}
-.doc b{font-weight:600;font-size:13px;line-height:1.3;text-align:center}
-.doc:hover .doc-ring,.doc:focus-visible .doc-ring{transform:translateY(-3px);box-shadow:0 10px 24px rgba(31,127,142,.26)}
-.doc:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:8px}
-@media(min-width:480px){.doc-ring{width:92px;height:92px}.doc b{font-size:14px}}
-@media(min-width:900px){.docs{padding:52px 0 56px}.docs-row{grid-template-columns:repeat(8,1fr);gap:12px}.doc-ring{width:112px;height:112px;padding:4px}.doc-ring img{border-width:4px}.doc b{font-size:15px}}
+/* Mobile: page scrolls inside its own area above the fixed bottom bars, so the bars never cover text or faces */
+@media(max-width:759px){
+ html,body{height:100%;overflow:hidden}
+ body{padding-bottom:0}
+ .page{position:fixed;top:0;left:0;right:0;bottom:104px;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;background:var(--stone)}
+ .eh-tag{left:12px;bottom:70px}
+ html.is-expired .page{position:static;overflow:visible;height:100%}
+}
+@media(max-width:420px){.hero .cta .btn{width:100%;padding:0 12px;font-size:12px;letter-spacing:.08em}.portrait figcaption{font-size:10px;letter-spacing:.12em}}
 </style>
 </head>
 <body>
@@ -203,14 +247,15 @@ html.is-expired .eh-tag,html.is-expired .eh-pop{display:none!important}
  </div>
 </div>
 <div class="expired"><div><h1>This preview has expired.</h1><p>Contact Edit Haus to bring it back.</p></div></div>
+<div class="page">
 <header>
  <div class="wrap nav">
-  <a class="brand" href="#top">North Texas Plastic Surgery<small>Plastic surgery &amp; med spa · Dallas and Fort Worth</small></a>
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true">NT</span><span class="txt">North Texas<small>Plastic Surgery</small></span></a>
   <nav class="links" aria-label="Main">
-   <a href="#highlights">Highlights</a>
-   <a href="#team">Providers</a>
-   <a href="#services">Med Spa</a>
-   <a href="#about">Surgeons</a>
+   <a href="#surgeons">Surgeons</a>
+   <a href="#procedures">Procedures</a>
+   <a href="#surgery-center">Surgery Center</a>
+   <a href="#medspa">Med Spa</a>
    <a href="#visit">Locations</a>
   </nav>
   <a class="btn" href="tel:+19726364902"><span class="long">Call (972) 636-4902</span><span class="short">Call us</span></a>
@@ -221,18 +266,18 @@ html.is-expired .eh-tag,html.is-expired .eh-pop{display:none!important}
 <div class="hero">
  <div class="wrap hero-grid">
   <div>
-   <span class="eyebrow">Dallas, Plano, Southlake, Frisco, McKinney &amp; Fort Worth</span>
-   <h1>Plastic surgery and med spa, <em>personalized to you.</em></h1>
-   <p class="lead">An elite surgical team led by board-certified and Harvard trained plastic surgeon Dr. Sacha Obaid, and a professionally trained team of injectors, aestheticians and skincare specialists across North Texas.</p>
+   <span class="eyebrow">Dallas · Plano · Southlake · Frisco · McKinney · Fort Worth</span>
+   <h1>Board-certified plastic surgery <em>across North Texas.</em></h1>
+   <p class="lead">An elite surgical team led by board-certified, Harvard-trained plastic surgeon and founder Dr. Sacha Obaid, with surgery performed in our own AAAASF-certified surgical facility.</p>
    <div class="cta">
-    <a class="btn" href="tel:+19726364902">Book a Consultation · (972) 636-4902</a>
-    <a class="btn ghost" href="#team">Meet our injectors</a>
+    <a class="btn light" href="tel:+19726364902">Book a Consultation · (972) 636-4902</a>
+    <a class="btn outline-light" href="#surgeons">Meet our surgeons</a>
    </div>
-   <p class="creds">Board-certified plastic surgeons · Aesthetic nurse practitioners and nurse injectors</p>
+   <p class="creds">Breast · Body and mommy makeover · Face · Procedures for men</p>
   </div>
   <figure class="portrait">
-   <img src="img/onna.jpg" width="600" height="750" alt="Onna, FNP-C, FNP-BC, aesthetic provider at North Texas Plastic Surgery">
-   <figcaption>Onna, FNP-C, FNP-BC · Southlake</figcaption>
+   <div class="frame"><img src="img/dr-obaid.jpg" width="864" height="1080" alt="Dr. Sacha Obaid, founder of North Texas Plastic Surgery"></div>
+   <figcaption><b>Sacha Obaid, M.D.</b><span>Founder · Plastic Surgeon</span></figcaption>
   </figure>
  </div>
 </div>
@@ -258,102 +303,129 @@ html.is-expired .eh-tag,html.is-expired .eh-pop{display:none!important}
 
 <div class="strip" id="highlights">
  <div class="wrap strip-grid">
-  <div class="stat"><b>6 locations</b><span>Southlake, Plano, Dallas, Frisco, McKinney and Fort Worth.</span></div>
-  <div class="stat"><b>5 providers</b><span>Aesthetic nurse practitioners and nurse injectors across our med spa locations.</span></div>
-  <div class="stat"><b>Harvard trained</b><span>Our surgical team is led by board-certified, Harvard trained plastic surgeon Dr. Sacha Obaid.</span></div>
+  <div class="stat"><b>8</b><span>Plastic surgeons on our surgical team, including our aesthetic surgery fellow.</span></div>
+  <div class="stat"><b>Harvard<em>-trained</em></b><span>Founder Dr. Sacha Obaid trained at Harvard Medical School, UT Southwestern and NYU.</span></div>
+  <div class="stat"><b>6</b><span>DFW locations: Dallas, Plano, Southlake, Frisco, McKinney and Fort Worth.</span></div>
+  <div class="stat"><b>AAAASF</b><span>Privately owned, accredited office-based surgical facility with four surgical suites.</span></div>
  </div>
 </div>
 
-<section class="services" id="team">
+<section class="proc" id="procedures">
  <div class="wrap">
   <div class="sec-head">
-   <span class="eyebrow">Aesthetic providers</span>
-   <h2>Meet our aesthetic providers.</h2>
-   <p>Experienced nurse practitioners and nurse injectors who prioritize safety, comfort and natural results.</p>
+   <span class="eyebrow">Surgical procedures</span>
+   <h2>Surgery planned around you.</h2>
+   <p>Our surgical team uses advanced, effective techniques in plastic surgery today, with a customized treatment plan specific to you.</p>
   </div>
-  <div class="team-grid ">
-   <div class="member"><img src="img/onna.jpg" alt="Onna, FNP-C, FNP-BC" loading="lazy"><b>Onna</b><small>FNP-C, FNP-BC · Southlake</small></div>
-   <div class="member"><img src="img/adrian.jpg" alt="Adrian, Nurse Injector" loading="lazy"><b>Adrian</b><small>Nurse Injector · Frisco</small></div>
-   <div class="member np"><b>Madison</b><small>RN, BSN, Nurse Injector · Southlake</small></div>
-   <div class="member np"><b>Brittney</b><small>MSN, FNP-C · Plano and Dallas</small></div>
-   <div class="member np"><b>Lauren</b><small>FNP-C · Fort Worth</small></div>
+  <div class="proc-grid">
+   <a class="pcard" href="https://www.northtexasplasticsurgery.com/dallas-breast-surgery/" target="_blank" rel="noopener">
+    <span class="num">01</span><h3>Breast Surgery</h3>
+    <p>For many women, breast size and shape are an important part of their image and self-confidence.</p>
+    <ul><li>Breast Augmentation</li><li>Breast Lift</li><li>Breast Reduction</li><li>Motiva and Sientra Implants</li></ul>
+    <span class="more">Explore breast surgery</span>
+   </a>
+   <a class="pcard" href="https://www.northtexasplasticsurgery.com/dallas-body-contouring/" target="_blank" rel="noopener">
+    <span class="num">02</span><h3>Body Contouring &amp; Mommy Makeover</h3>
+    <p>Liposuction is a body sculpting surgical procedure that reshapes targeted areas of the body.</p>
+    <ul><li>Mommy Makeover</li><li>Tummy Tuck</li><li>Liposuction</li><li>Brazilian Butt Lift</li><li>Arm Lift</li><li>Thigh Lift</li></ul>
+    <span class="more">Explore body contouring</span>
+   </a>
+   <a class="pcard" href="https://www.northtexasplasticsurgery.com/dallas-facial-surgery/" target="_blank" rel="noopener">
+    <span class="num">03</span><h3>Facial Surgery</h3>
+    <p>Surgical options for the face, including rhinoplasty, facelift, eyelid surgery and more.</p>
+    <ul><li>Rhinoplasty</li><li>Facelift</li><li>Eyelid Surgery</li><li>Brow Lift</li><li>Chin Reshaping</li></ul>
+    <span class="more">Explore facial surgery</span>
+   </a>
+   <a class="pcard" href="https://www.northtexasplasticsurgery.com/dallas-male-plastic-surgery/" target="_blank" rel="noopener">
+    <span class="num">04</span><h3>Procedures for Men</h3>
+    <p>Surgical and restorative options designed for men, from body contouring to hair restoration.</p>
+    <ul><li>Gynecomastia</li><li>Daddy Do-Over</li><li>Liposuction</li><li>ARTAS iX Robotic Hair Restoration</li></ul>
+    <span class="more">Explore men's procedures</span>
+   </a>
   </div>
  </div>
 </section>
 
-<section id="why">
- <div class="wrap">
-  <div class="sec-head">
-   <span class="eyebrow">Why our med spa</span>
-   <h2>The place to be for the latest med spa services.</h2>
-   <p>Each of our offices has a professionally trained team of injectors, aestheticians and skincare specialists.</p>
+<section class="center" id="surgery-center">
+ <div class="wrap center-grid">
+  <div>
+   <span class="eyebrow">Our surgery center</span>
+   <h2>Surgery in our own accredited facility.</h2>
+   <p>All surgical procedures are performed at our privately owned, AAAASF-certified office-based surgical facility, with four state-of-the-art surgical suites in our Southlake location.</p>
+   <p>Our staff includes medical assistants, surgical technicians and registered nurses who specialize in aesthetic surgery, with safety as our ultimate goal.</p>
   </div>
-  <div class="two">
-   <div class="card"><h3>Backed by plastic surgeons</h3><p>We have an advantage that many med spa only practices do not: we can consult with you on whether to upgrade to a surgical procedure, or even combine surgery with a non-surgical option, for more precise results.</p><ul><li>Injectables and biostimulators</li><li>Laser and light treatments</li><li>Body contouring</li></ul></div>
-   <div class="card"><h3>Only the best products</h3><p>As our doctors stay ahead of developments in non-surgical and minimally invasive treatments, we only select the best products for our patients, from Botox and Juvéderm to Sculptra and medical-grade skincare.</p><ul><li>Alastin, EltaMD and SkinCeuticals</li><li>SkinMedica</li><li>Customized treatment plans</li></ul></div>
+  <div class="facts">
+   <div><b>4</b><span>Surgical suites</span></div>
+   <div><b>AAAASF</b><span>Accredited</span></div>
+   <div><b>In-house</b><span>Office-based facility</span></div>
+   <div><b>Southlake</b><span>Surgery center</span></div>
   </div>
- </div>
-</section>
-
-<section class="services" id="services">
- <div class="wrap">
-  <div class="sec-head">
-   <span class="eyebrow">Med spa services</span>
-   <h2>Treatments for every goal.</h2>
-   <p>Address cosmetic concerns from unwanted fat to hair loss, scars, fine lines and wrinkles.</p>
-  </div>
-  <ul class="svc-list">
-   <li><i>01</i>Botox and Dysport</li>
-   <li><i>02</i>Juvéderm and Restylane fillers</li>
-   <li><i>03</i>Sculptra</li>
-   <li><i>04</i>Kybella</li>
-   <li><i>05</i>PDO Max threads</li>
-   <li><i>06</i>Morpheus8</li>
-   <li><i>07</i>Ultherapy</li>
-   <li><i>08</i>CoolSculpting</li>
-   <li><i>09</i>HydraFacial and DiamondGlow</li>
-   <li><i>10</i>Microneedling and PRP</li>
-  </ul>
  </div>
 </section>
 
 <section class="about" id="about">
  <div class="wrap about-grid">
   <div>
-   <span class="eyebrow">Our surgeons</span>
-   <h2 style="font-size:clamp(34px,6vw,52px);margin:10px 0 18px">Plastic surgeons serving North Texas.</h2>
-   <p class="big">Our entire staff is committed to helping you reach your aesthetic goals with a customized treatment plan specific to you.</p>
+   <span class="eyebrow">Why North Texas Plastic Surgery</span>
+   <h2>Plastic surgeons serving North Texas.</h2>
+   <p class="big">Our elite surgical team, led by board-certified and Harvard-trained plastic surgeon Dr. Sacha Obaid, uses the most advanced, effective techniques in plastic surgery today.</p>
    <p>If you are looking to enhance the appearance of your face or breasts, or improve your figure, but have been unsuccessful with diet, exercise or non-invasive treatments, it may be time to consider surgical options.</p>
    <p>We have the knowledge, experience and passion for excellence to help you look and feel your best.</p>
-   <div class="chips"><span>Board-certified plastic surgeons</span><span>Harvard trained</span><span>Aesthetic fellowship training</span><span>Real patient selfies</span></div>
   </div>
-  <div class="timeline">
-   <div><b>Our surgeons</b></div>
-   <div><b>Sacha Obaid, M.D.</b><span>Board-certified plastic surgeon</span></div>
-   <div><b>Casey Anderson, M.D., FACS</b><span>Plastic surgeon</span></div>
-   <div><b>Jeremy Bosworth, M.D.</b><span>Plastic surgeon</span></div>
-   <div><b>Grant Bond, M.D.</b><span>Board-certified plastic surgeon</span></div>
-   <div><b>Jason Green, M.D.</b><span>Plastic surgeon</span></div>
-   <div><b>Arvind Manisundaram, M.D.</b><span>Plastic surgeon</span></div>
-   <div><b>Alexandrea Kim, M.D.</b><span>Plastic surgeon</span></div>
-   <div><b>Taylor Chishom, M.D.</b><span>Fellow</span></div>
+  <ul class="roster">
+   <li><a href="https://www.northtexasplasticsurgery.com/team/dr-sacha-obaid/" target="_blank" rel="noopener"><b>Sacha Obaid, M.D.</b><span>Founder · Board-certified</span></a></li>
+   <li><a href="https://www.northtexasplasticsurgery.com/team/dr-casey-anderson-plastic-surgeon/" target="_blank" rel="noopener"><b>Casey Anderson, M.D., FACS</b><span>Double board-certified</span></a></li>
+   <li><a href="https://www.northtexasplasticsurgery.com/team/jeremy-bosworth/" target="_blank" rel="noopener"><b>Jeremy Bosworth, M.D.</b><span>Plastic surgeon</span></a></li>
+   <li><a href="https://www.northtexasplasticsurgery.com/team/grant-bond-m-d/" target="_blank" rel="noopener"><b>Grant Bond, M.D.</b><span>Board-certified</span></a></li>
+   <li><a href="https://www.northtexasplasticsurgery.com/team/dr-jason-green/" target="_blank" rel="noopener"><b>Jason Green, M.D.</b><span>Plastic surgeon</span></a></li>
+   <li><a href="https://www.northtexasplasticsurgery.com/team/arvind-manisundaram-m-d/" target="_blank" rel="noopener"><b>Arvind Manisundaram, M.D.</b><span>Associate</span></a></li>
+   <li><a href="https://www.northtexasplasticsurgery.com/team/alexandrea-kim-md/" target="_blank" rel="noopener"><b>Alexandrea Kim, M.D.</b><span>Plastic surgeon</span></a></li>
+   <li><a href="https://www.northtexasplasticsurgery.com/team/dr-taylor-chishom-m-d-fellowship/" target="_blank" rel="noopener"><b>Taylor Chishom, M.D.</b><span>Fellow</span></a></li>
+  </ul>
+ </div>
+</section>
+
+<section class="medspa" id="medspa">
+ <div class="wrap medspa-grid">
+  <div>
+   <span class="eyebrow">Also at our offices</span>
+   <h2>Med spa and injectables.</h2>
+   <p>While we are experts in plastic surgery procedures, each of our offices also has a professionally trained team of injectors, aestheticians and skincare specialists who offer med spa services. Our surgeons can also consult with you on whether to combine surgery with a non-surgical option.</p>
+   <p class="ms-providers">Aesthetic providers include Onna, FNP-C, FNP-BC (Southlake), Adrian, Nurse Injector (Frisco), Madison, RN, BSN (Southlake), Brittney, MSN, FNP-C (Plano and Dallas) and Lauren, FNP-C (Fort Worth).</p>
+   <a class="ms-link" href="https://www.northtexasplasticsurgery.com/dallas-medspa/" target="_blank" rel="noopener">View med spa services</a>
   </div>
+  <ul class="ms-list">
+   <li>Botox and Dysport</li>
+   <li>Restylane and Juvéderm fillers</li>
+   <li>Sculptra</li>
+   <li>Laser treatments</li>
+   <li>Microneedling</li>
+   <li>CoolSculpting</li>
+   <li>HydraFacial</li>
+   <li>Chemical peels</li>
+  </ul>
  </div>
 </section>
 
 <section class="visit" id="visit">
  <div class="wrap visit-grid">
   <div>
-   <span class="eyebrow">Visit</span>
-   <h2 style="font-size:clamp(34px,6vw,52px);margin:10px 0 14px">Call to book your consultation.</h2>
-   <p>Get started with your complimentary consultation at the location nearest you.</p>
+   <span class="eyebrow">Consultation</span>
+   <h2>Call to book your consultation.</h2>
+   <p>Reach out to us today and get started with your complimentary consultation at the location nearest you.</p>
    <a class="big-phone" href="tel:+19726364902">(972) 636-4902</a>
-   <a class="btn" href="tel:+19726364902">Book a Consultation</a>
+   <a class="btn light" href="tel:+19726364902">Book a Consultation</a>
+   <p class="finance"><b>Financing:</b> North Texas Plastic Surgery partners with Cherry, CareCredit and PatientFi to offer a range of financing options. <a href="https://www.northtexasplasticsurgery.com/plastic-surgery-financing/" target="_blank" rel="noopener">Learn about financing</a>.</p>
   </div>
-  <div class="info">
-   <div><small>Southlake</small>415 E Southlake Blvd #101, Southlake, TX 76092<br>Med Spa: 425 E Southlake Blvd #100</div>
-   <div><small>Plano · Dallas</small>5412 W Plano Pkwy #101, Plano, TX 75093<br>8201 Preston Road, Suite 160, Dallas, TX 75225</div>
-   <div><small>Frisco · McKinney · Fort Worth</small>5858 Main St #280, Frisco, TX 75034<br>8080 State Hwy 121, Suite 120, McKinney, TX 75070<br>5668 Edwards Ranch Rd #300, Fort Worth, TX 76109</div>
+  <div>
+   <div class="loc-grid">
+    <div class="loc"><small>Southlake</small>415 E Southlake Blvd #101<br>Southlake, TX 76092</div>
+    <div class="loc"><small>Plano</small>5412 W Plano Pkwy #101<br>Plano, TX 75093</div>
+    <div class="loc"><small>Dallas</small>8201 Preston Road, Suite 160<br>Dallas, TX 75225</div>
+    <div class="loc"><small>Frisco</small>5858 Main St #280<br>Frisco, TX 75034</div>
+    <div class="loc"><small>McKinney</small>8080 State Hwy 121, Suite 120<br>McKinney, TX 75070</div>
+    <div class="loc"><small>Fort Worth</small>5668 Edwards Ranch Rd #300<br>Fort Worth, TX 76109</div>
+   </div>
   </div>
  </div>
 </section>
@@ -373,6 +445,7 @@ html.is-expired .eh-tag,html.is-expired .eh-pop{display:none!important}
   <div class="row"><span>© North Texas Plastic Surgery</span><span class="note">Preview concept by Edit Haus</span></div>
  </div>
 </footer>
+</div>
 <a class="btn sticky-call" href="tel:+19726364902">Book a Consultation · (972) 636-4902</a>
 
 <script>
@@ -406,12 +479,15 @@ const BOOKING_URL = "mailto:edithausagency@gmail.com?subject=Book%20a%20call%20a
   document.getElementById("eh-claim").addEventListener("click", function(){ count("popup-claim"); });
 
   setTimeout(openPop, 20000);
+  var scroller = document.querySelector(".page");
   function onScroll(){
     var doc = document.documentElement;
-    var max = doc.scrollHeight - window.innerHeight;
-    if (max > 0 && (window.scrollY / max) >= 0.5) { openPop(); window.removeEventListener("scroll", onScroll); }
+    var y = window.scrollY, max = doc.scrollHeight - window.innerHeight;
+    if (scroller && scroller.scrollHeight > scroller.clientHeight + 2 && getComputedStyle(scroller).overflowY === "auto") { y = scroller.scrollTop; max = scroller.scrollHeight - scroller.clientHeight; }
+    if (max > 0 && (y / max) >= 0.5) { openPop(); window.removeEventListener("scroll", onScroll); if (scroller) scroller.removeEventListener("scroll", onScroll); }
   }
   window.addEventListener("scroll", onScroll, {passive:true});
+  if (scroller) scroller.addEventListener("scroll", onScroll, {passive:true});
 
   // Any click on a site link or button opens the pop-up instead (except inside the pop-up).
   document.addEventListener("click", function(e){
