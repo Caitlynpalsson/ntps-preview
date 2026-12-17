@@ -172,6 +172,21 @@ html.is-expired .eh-tag,html.is-expired .eh-pop{display:none!important}
 .portrait.land img{aspect-ratio:3/2}
 .hero-logo{display:block;height:54px;width:auto;margin-bottom:18px}
 @media(min-width:760px){.team-grid{grid-template-columns:repeat(var(--tc,5),1fr)}.team-grid.three{grid-template-columns:repeat(3,1fr)}}
+
+/* Meet our surgeons: round headshot row */
+.docs{padding:40px 0 44px;background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.docs-head{text-align:center;margin-bottom:26px}
+.docs-head h2{font-size:clamp(28px,4.4vw,40px);margin-top:8px}
+.docs-row{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:22px 8px;justify-items:center}
+.docs-row li{width:100%}
+.doc{display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.doc-ring{display:block;width:76px;height:76px;padding:3px;border-radius:50%;background:linear-gradient(145deg,var(--accent),var(--brand-d));box-shadow:0 6px 18px rgba(31,127,142,.16);transition:transform .2s ease,box-shadow .2s ease}
+.doc-ring img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid var(--paper);background:var(--glow)}
+.doc b{font-weight:600;font-size:13px;line-height:1.3;text-align:center}
+.doc:hover .doc-ring,.doc:focus-visible .doc-ring{transform:translateY(-3px);box-shadow:0 10px 24px rgba(31,127,142,.26)}
+.doc:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:8px}
+@media(min-width:480px){.doc-ring{width:92px;height:92px}.doc b{font-size:14px}}
+@media(min-width:900px){.docs{padding:52px 0 56px}.docs-row{grid-template-columns:repeat(8,1fr);gap:12px}.doc-ring{width:112px;height:112px;padding:4px}.doc-ring img{border-width:4px}.doc b{font-size:15px}}
 </style>
 </head>
 <body>
@@ -221,6 +236,25 @@ html.is-expired .eh-tag,html.is-expired .eh-pop{display:none!important}
   </figure>
  </div>
 </div>
+
+<section class="docs" id="surgeons" aria-labelledby="surgeons-title">
+ <div class="wrap">
+  <div class="docs-head">
+   <span class="eyebrow">Our surgical team</span>
+   <h2 id="surgeons-title">Meet our surgeons</h2>
+  </div>
+  <ul class="docs-row">
+   <li><a class="doc" href="https://www.northtexasplasticsurgery.com/team/dr-sacha-obaid/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/obaid.jpg" width="320" height="320" alt="Dr. Sacha Obaid"></span><b>Dr. Obaid</b></a></li>
+   <li><a class="doc" href="https://www.northtexasplasticsurgery.com/team/dr-casey-anderson-plastic-surgeon/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/anderson.jpg" width="320" height="320" alt="Dr. Casey Anderson"></span><b>Dr. Anderson</b></a></li>
+   <li><a class="doc" href="https://www.northtexasplasticsurgery.com/team/jeremy-bosworth/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/bosworth.jpg" width="320" height="320" alt="Dr. Jeremy Bosworth"></span><b>Dr. Bosworth</b></a></li>
+   <li><a class="doc" href="https://www.northtexasplasticsurgery.com/team/grant-bond-m-d/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/bond.jpg" width="320" height="320" alt="Dr. Grant Bond"></span><b>Dr. Bond</b></a></li>
+   <li><a class="doc" href="https://www.northtexasplasticsurgery.com/team/dr-jason-green/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/green.jpg" width="320" height="320" alt="Dr. Jason Green"></span><b>Dr. Green</b></a></li>
+   <li><a class="doc" href="https://www.northtexasplasticsurgery.com/team/arvind-manisundaram-m-d/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/mani.jpg" width="320" height="320" alt="Dr. Arvind Manisundaram"></span><b>Dr. Mani</b></a></li>
+   <li><a class="doc" href="https://www.northtexasplasticsurgery.com/team/alexandrea-kim-md/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/kim.jpg" width="320" height="320" alt="Dr. Alexandrea Kim"></span><b>Dr. Kim</b></a></li>
+   <li><a class="doc" href="https://www.northtexasplasticsurgery.com/team/dr-taylor-chishom-m-d-fellowship/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/chishom.jpg" width="320" height="320" alt="Dr. Taylor Chishom"></span><b>Dr. Chishom</b></a></li>
+  </ul>
+ </div>
+</section>
 
 <div class="strip" id="highlights">
  <div class="wrap strip-grid">
